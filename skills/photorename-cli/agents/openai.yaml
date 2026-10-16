@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photorename CLI"
+  short_description: "Safely develop and verify the photo renaming CLI"
+  default_prompt: "Use $photorename-cli to implement or verify a safe photo-renaming workflow."
